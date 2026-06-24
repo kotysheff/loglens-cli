@@ -165,4 +165,4 @@ It demonstrates:
 
 ## Author
 
-Created by Georgiy Kotyshev as a Python and QA automation portfolio project.
+Created by kotysheff as a Python and QA automation portfolio project.
